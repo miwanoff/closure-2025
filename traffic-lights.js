@@ -7,7 +7,10 @@ function trafficLights(name) {
     } else {
       color = "green";
     }
-    return color;
+    let arr = {};
+    arr.name = name;
+    arr.color = color;
+    return arr;
   };
   return light;
 }
@@ -15,8 +18,14 @@ function trafficLights(name) {
 let trafficLight1 = trafficLights("15");
 let trafficLight2 = trafficLights("25");
 
-console.log(trafficLight1());
-console.log(trafficLight1());
-console.log(trafficLight1());
-console.log(trafficLight1());
-console.log(trafficLight1());
+let tl1 = trafficLight1();
+console.log(`%c ${tl1.name}`, `background: ${tl1.color}`);
+tl1 = trafficLight1();
+console.log(`%c ${tl1.name}`, `background: ${tl1.color}`);
+// console.log(trafficLight1());
+// console.log(trafficLight2());
+// console.log(trafficLight2());
+// console.log(trafficLight1());
+// console.log(trafficLight2());
+// console.log(trafficLight1());
+// console.log(trafficLight1());
